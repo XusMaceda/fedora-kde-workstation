@@ -1,0 +1,20 @@
+# Backups locales pesados
+backups/
+
+# Archivos temporales
+*.tmp
+*.bak
+*~
+
+# Logs
+*.log
+
+# Cachés
+.cache/
+__pycache__/
+
+# Datos sensibles
+*.key
+*.pem
+id_rsa
+id_ed25519

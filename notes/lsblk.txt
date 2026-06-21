@@ -1,0 +1,10 @@
+NAME                                          FSTYPE      FSVER LABEL      UUID                                 FSAVAIL FSUSE% MOUNTPOINTS
+zram0                                         swap        1     zram0      b0bda2e8-cf44-4bc3-ac70-fc6741ebe9a3                [SWAP]
+nvme0n1                                                                                                                        
+├─nvme0n1p1                                   vfat        FAT32            AC17-9753                               136M    31% /boot/efi
+├─nvme0n1p2                                                                                                                    
+├─nvme0n1p3                                   ntfs                         CA9A17C79A17AF47                                    
+├─nvme0n1p4                                   ntfs                         DE604AF0604ACEC9                                    
+├─nvme0n1p5                                   ext4        1.0   fedoraBoot dd327e5f-28ca-4b0b-8e66-d38e2beab186      6G     6% /boot
+└─nvme0n1p6                                   crypto_LUKS 2                e817d3a8-d4d4-4cf3-8664-47242903cc10                
+  └─luks-e817d3a8-d4d4-4cf3-8664-47242903cc10 xfs               fedora     c940d948-0851-411c-bf40-c2826a28e784  523,4G     4% /

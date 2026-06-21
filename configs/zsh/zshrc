@@ -1,0 +1,27 @@
+# Starship prompt
+eval "$(starship init zsh)"
+
+# Zsh extras
+source /usr/share/zsh-autosuggestions/zsh-autosuggestions.zsh
+source /usr/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
+
+# Aliases básicos
+alias ll='ls -lah'
+alias gs='git status'
+alias cls='clear'
+alias py='python'
+alias k='kitty'
+
+# Navegación rápida
+alias ..='cd ..'
+alias ...='cd ../..'
+alias la='eza -lah --icons'
+alias lt='eza --tree --level=2 --icons'
+alias grep='grep --color=auto'
+alias ff='fastfetch'
+
+#THIS MUST BE AT THE END OF THE FILE FOR SDKMAN TO WORK!!!
+export SDKMAN_DIR="$HOME/.sdkman"
+[[ -s "$HOME/.sdkman/bin/sdkman-init.sh" ]] && source "$HOME/.sdkman/bin/sdkman-init.sh"
+
+. "$HOME/.local/bin/env"

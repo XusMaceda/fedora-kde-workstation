@@ -1,0 +1,2 @@
+TARGET SOURCE                                                FSTYPE OPTIONS
+/      /dev/mapper/luks-e817d3a8-d4d4-4cf3-8664-47242903cc10 xfs    rw,relatime,seclabel,inode64,logbufs=8,logbsize=32k,noquota
